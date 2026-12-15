@@ -51,6 +51,8 @@ Large Language Model (LLM) refers to a deep learning model trained with a large 
 
 ### 3. AI Chat (Official)
 
+- **[AIVideoChat: https://aivideochat.im/ai-video-chat](https://aivideochat.im/ai-video-chat)** - **_Freemium_** - _Browser-based real-time AI voice and video chat with instant no-login voice preview and optional camera._
+
 3.1 **[OpenAI ChatGPT: https://chat.openai.com/chat](https://chat.openai.com/chat)** - **_Freemium_** - _Developing safe and beneficial AI requires people from a wide range of disciplines and backgrounds._
 
 3.2 **[Bing Chat: https://www.bing.com](https://www.bing.com)** - **_Free_** - _ChatGPT for new bing._
