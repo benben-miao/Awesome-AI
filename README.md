@@ -71,6 +71,8 @@ Large Language Model (LLM) refers to a deep learning model trained with a large 
 
 3.10 **[Colossalai Chat: https://chat.colossalai.org](https://chat.colossalai.org)** - **_Free_** - _Colossalai Chat._
 
+3.11 **[Seb AI: https://sebaioffical.lovable.app](https://sebaioffical.lovable.app)** - **_Free_** - _Free AI chat with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1, no sign-up needed, API with tools and reasoning supported, models trained by Seb AI Inc._
+
 ### 4. AI Code (Official)
 
 4.1 **[Github Copilot: https://github.com/features/copilot](https://github.com/features/copilot)** - **_Paid_** - _Your AI pair programmer._
